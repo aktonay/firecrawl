@@ -5,6 +5,8 @@ from swarm.repl import run_demo_loop
 import dotenv
 from openai import OpenAI
 
+import utils.transport
+import utils.session
 dotenv.load_dotenv()
 
 # Initialize FirecrawlApp and OpenAI
