@@ -6,6 +6,8 @@ import dotenv
 from serpapi import GoogleSearch
 from openai import OpenAI
 
+import utils.transport
+import utils.session
 dotenv.load_dotenv()
 
 # Initialize FirecrawlApp and OpenAI
