@@ -1,7 +1,6 @@
 .DS_Store
 /node_modules/
 /dist/
-.env
 *.csv
 dump.rdb
 /mongo-data
@@ -37,7 +36,6 @@ apps/js-sdk/firecrawl/dist
 /apps/api/logs/*
 /apps/api/debug/*
 
-.vscode
 llm-links.txt
 mapped-links.txt
 gke-key.json
@@ -48,3 +46,4 @@ CLAUDE.local.md
 temp_auto_push.bat
 temp_interactive_push.bat
 branch_structure.json
+config.bat
